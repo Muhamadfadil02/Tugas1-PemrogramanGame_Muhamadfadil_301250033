@@ -5,6 +5,9 @@ video tutorial **"Learn Python by making a game"** dari Clear Code
 (https://youtu.be/AY9MnQ4x3zk). Gambar, font, dan audio berasal dari repo
 resmi Clear Code: https://github.com/clear-code-projects/UltimatePygameIntro
 
+Repo hasil praktikum:
+https://github.com/Muhamadfadil02/Tugas1-PemrogramanGame_Muhamadfadil_301250033
+
 ## Cara menjalankan di VS Code
 
 1. Install Python 3.9+ dari https://www.python.org (centang "Add Python to PATH").
@@ -39,5 +42,5 @@ pixel-runner-game/
 ├── tahap/             <- versi bertahap (untuk riwayat commit)
 ├── graphics/  font/  audio/
 ├── requirements.txt
-└── commit_bertahap.py <- skrip bantu commit
+└── TUTORIAL.pdf       <- panduan langkah demi langkah
 ```
